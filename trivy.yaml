@@ -2,4 +2,4 @@
 # ponytail: kubectl is upstream's static binary, its Go CVEs are upstream's to fix; only the base image is scanned.
 scan:
   skip-files:
-    - bin/kubectl
+    - usr/bin/kubectl  # /bin is a symlink to /usr/bin in the base image
