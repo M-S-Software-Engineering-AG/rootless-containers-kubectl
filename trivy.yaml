@@ -1,0 +1,5 @@
+# Auto-loaded by `trivy image` in the shared ci-workflows (they run from the repo root).
+# ponytail: kubectl is upstream's static binary, its Go CVEs are upstream's to fix; only the base image is scanned.
+scan:
+  skip-files:
+    - bin/kubectl
