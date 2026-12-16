@@ -4,7 +4,7 @@ variable "REGISTRY" {
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 variable "KUBECTL_VERSION" {
-  default = "v1.37.4"
+  default = "v1.38.0"
 }
 
 # Set by the release workflow from the git tags; this default only tags local builds.
